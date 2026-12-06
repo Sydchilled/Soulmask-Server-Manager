@@ -23,7 +23,7 @@ A browser-based management panel for running and administering **Soulmask** dedi
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/) v18 or higher
+- [Node.js](https://nodejs.org/) v16 or newer (20 LTS recommended)
 - [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) installed and accessible
 - A Steam account that owns Soulmask (for downloading server files)
 - Windows 10/11 or a modern Linux distro (Ubuntu 20.04+ recommended)
@@ -32,27 +32,32 @@ A browser-based management panel for running and administering **Soulmask** dedi
 
 ## Installation
 
+Download **all** the files from the latest [release](../../releases/latest) into one folder. The installer needs `server.js`, `index.html` and the manual PDF beside it.
+
 ### Windows
 
-1. Download the latest `.exe` installer from the [Releases](../../releases) page
-2. Run the installer and follow the prompts
-3. Launch **ChillWithSyd Server Manager** from your desktop or Start menu
-4. Open your browser to `http://localhost:3000`
+1. Run the `ChillWithSyd-Setup-...-Windows.exe` installer and follow the prompts
+2. Launch **ChillWithSyd Server Manager**
+3. Open your browser to `http://localhost:3000`
 
 ### Linux
 
-1. Download the latest `.sh` installer from the [Releases](../../releases) page
-2. Make it executable and run it:
+1. In that folder, run:
    ```bash
-   chmod +x chillwithsyd-soulmask-setup.sh
-   ./chillwithsyd-soulmask-setup.sh
+   bash ChillWithSyd-Setup-*-Linux.sh
    ```
-3. Start the manager:
+2. On systems with systemd and sudo, the installer sets up a service:
    ```bash
-   cd ~/chillwithsyd
-   npm start
+   chillwithsyd start
+   chillwithsyd stop
+   chillwithsyd status
    ```
-4. Open your browser to `http://localhost:3000`
+   Otherwise, run `bash ~/chillwithsyd/start.sh`
+3. Open your browser to `http://localhost:3000` (or the port you chose)
+
+## Security
+
+Change the default admin password before starting a server. Do not forward the manager's web port to the internet.
 
 ---
 
