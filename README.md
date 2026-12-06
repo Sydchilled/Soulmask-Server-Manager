@@ -4,7 +4,7 @@ A browser-based management panel for running and administering **Soulmask** dedi
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Platform: Windows & Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue)
-![Node.js](https://img.shields.io/badge/Node.js-18%2B-green)
+![Node.js](https://img.shields.io/badge/Node.js-22%2B-green)
 
 ---
 
@@ -23,7 +23,7 @@ A browser-based management panel for running and administering **Soulmask** dedi
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/) v16 or newer (20 LTS recommended)
+- [Node.js](https://nodejs.org/) v22 or newer (24 LTS recommended)
 - [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) installed and accessible
 - A Steam account that owns Soulmask (for downloading server files)
 - Windows 10/11 or a modern Linux distro (Ubuntu 20.04+ recommended)
